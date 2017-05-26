@@ -19,7 +19,7 @@
    * Add hook for **s2s_out_packet** event in **mod_stream_mgmt_s2s.erl**;
 5. Request acknowledgement after every sent stanza:
    * Add hook for **s2s_out_handle_send** event in **mod_stream_mgmt_s2s.erl**;
-   * Send <r xmlns = 'urn:xmpp:sm:3'/> if stanza was sent successfully.
+   * Request an acknowledgement if stanza was sent successfully.
 6. Receive acknowledgement:
    * Using hook for **s2s_out_packet** event.
 7. Stream is terminated (event **s2s_out_closed**).
