@@ -27,4 +27,4 @@
    * Reconnect to remote server;
    * Request resumption;
    * Retransmit any stanzas that were not handled during the previous session.
-8. 
+8. Add event s2s_out_terminated and hook for it (?).
