@@ -26,5 +26,6 @@
    * Add hook for **s2s_out_closed** event in **mod_stream_mgmt_s2s.erl**;
    * Reconnect to remote server;
    * Request resumption;
-   * Retransmit any stanzas that were not handled during the previous session.
+   * Retransmit any stanzas that were not handled during the previous session;
+   * Alternative action regarding any unhandled stanzas.
 8. Add event s2s_out_terminated and hook for it (?).
